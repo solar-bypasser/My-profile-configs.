@@ -1,0 +1,38 @@
+<svg width="900" height="180" viewBox="0 0 900 180" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="redGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffb0b0"/>
+      <stop offset="50%" stop-color="#ff6f6f"/>
+      <stop offset="100%" stop-color="#ffb0b0"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="900" height="180" rx="24" fill="#090909"/>
+
+  <text x="450" y="108"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="64"
+        font-weight="800"
+        letter-spacing="7"
+        fill="url(#redGlow)"
+        filter="url(#glow)">
+    SOLAR BYPASSER
+    <animate attributeName="opacity"
+             values="0.55;1;0.55"
+             dur="2.4s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <rect x="110" y="132" width="680" height="2" rx="1" fill="#ff8585" opacity="0.65">
+    <animate attributeName="width" values="80;680;80" dur="3s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="410;110;410" dur="3s" repeatCount="indefinite"/>
+  </rect>
+</svg>
